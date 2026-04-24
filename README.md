@@ -35,8 +35,8 @@ Eight specialized agents in a LangGraph StateGraph pipeline. Each agent is a pur
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/social-campaign-agent.git
-cd social-campaign-agent
+git clone https://github.com/khuddite/adobe-technical-assessment.git
+cd adobe-technical-assessment
 
 # Install dependencies
 uv sync
@@ -97,7 +97,6 @@ Products with a `hero_image` path reuse that asset; products without get a hero 
 - **LangGraph StateGraph** for multi-agent orchestration — typed state, clear data flow, easy to test each agent independently
 - **gpt-image-1.5** for all image generation — transparent product cutouts (`background="transparent"`) and opaque background scenes (`background="opaque"`) from one model
 - **Separate background + product compositing** — backgrounds are generated independently from product images, then layered together with Pillow. This gives full control over product placement, sizing, and text overlay
-- **Aspect-aware product scaling** — products scale differently per ratio (e.g. 95% width on 9:16 stories, 90% on 1:1 squares) with edge-bleed support for landscape products on tall frames
 - **Pillow for text and logo overlay** — deterministic rendering with playful fonts (Permanent Marker headlines, Raleway body) and automatic CJK fallback (Arial Unicode) for non-Latin scripts
 - **Jinja2 reporter** (not LLM-powered) — fast, reliable, zero API cost
 

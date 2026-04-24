@@ -1,10 +1,10 @@
 {
-  "campaign_name": "FreshCo Matchday — England 2025",
+  "campaign_name": "FreshCo Matchday — España 2025",
   "brand": {
     "name": "FreshCo",
     "colors": ["#0B3D2E", "#C5FF00", "#F0EDE6", "#111827"],
     "logo_path": "assets/freshco.png",
-    "guidelines": "Tone: confident, restrained intensity — never loud or gimmicky. Visuals evoke the calm before the whistle: tunnel walks, floodlit warm-ups, mist rising off a freshly cut pitch at dusk. Primary palette is deep forest green with sharp neon-lime highlights; warm off-white and near-black anchor typography. Backgrounds should lean into cinematic sports atmospheres: rain-slicked surfaces, stadium tunnel light spill, dewy grass at golden hour, condensation and cool textures. Lighting must feel editorial — directional, moody, with intentional shadow play. Typography: geometric sans-serif, uppercase headlines, generous letter-spacing. Avoid all hydration clichés ('quench', 'refresh', 'splash'). No discount language. Celebrate quiet discipline — early pitch sessions, ice baths, match-day routines — never glorify pain. No competitor branding or stock-photo aesthetics."
+    "guidelines": "Tone: confident, restrained intensity — never loud or gimmicky. Visuals evoke the calm before the whistle: tunnel walks, floodlit warm-ups, heat haze rising off a sun-baked pitch at dusk. Primary palette is deep forest green with sharp neon-lime highlights; warm off-white and near-black anchor typography. Backgrounds should lean into cinematic sports atmospheres: terracotta light spill, stadium tunnel shadows, dewy grass at golden hour, condensation and cool textures against Mediterranean warmth. Lighting must feel editorial — directional, moody, with intentional shadow play. Typography: geometric sans-serif, uppercase headlines, generous letter-spacing. Avoid all hydration clichés ('saciar', 'refrescar', 'chapuzón'). No discount language. Celebrate quiet discipline — early pitch sessions, ice baths, match-day routines — never glorify pain. No competitor branding or stock-photo aesthetics."
   },
   "products": [
     {
@@ -20,9 +20,9 @@
       "key_features": ["no artificial colours", "light citrus taste", "20 servings per tub", "Informed Sport certified"]
     }
   ],
-  "target_region": "England",
-  "target_language": "en-GB",
-  "target_audience": "Professional and semi-professional footballers across the English pyramid — from the EFL and National League to ambitious academy pros — ages roughly 18–35, who train most days, play a congested fixture schedule, and prioritise hydration, electrolytes, and recovery between matches and travel",
-  "campaign_message": "From the training pitch to matchday — hydrate with purpose, recover with discipline. Built for the full ninety.",
+  "target_region": "Spain",
+  "target_language": "es-ES",
+  "target_audience": "Professional and semi-professional footballers across the entire Spanish pyramid — from LaLiga and LaLiga Hypermotion down to Primera Federación, Segunda Federación, and rising academy prospects — aged 18 to 35, training almost daily, facing demanding fixture calendars under Mediterranean heat, and prioritising hydration, electrolytes, and recovery between matches and road trips",
+  "campaign_message": "From training ground to starting eleven — hydrate with purpose, recover with discipline. Built for the full ninety minutes.",
   "aspect_ratios": ["1:1", "9:16", "16:9"]
 }
